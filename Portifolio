@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio - Enzo Gabriel Tomas De Souza</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <div class="header-perfil">
+    <img src="assets/foto.jpg" class="foto-perfil">
+
+    <div>
+        <h1>Enzo Gabriel Tomas De Souza</h1>
+        <p>Estudante de Análise e Desenvolvimento de Sistemas (1º semestre). Atualmente estagiando na 2RPNET</p>
+    </div>
+</div>Etagiando na 2RPNET</p>
+
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Conteúdo -->
+  <main>
+    <!-- Sobre -->
+    <section id="sobre">
+      <h2>Sobre mim</h2>
+      <p>
+       Estudante de Análise e Desenvolvimento de Software no SENAI, focado em desenvolvimento Java e construção de soluções backend.
+Tenho interesse em arquitetura de sistemas, boas práticas de programação e banco de dados.
+Meu objetivo é iniciar minha carreira como desenvolvedor Java e crescer profissionalmente na área de tecnologia.
+      </p>
+
+      <h3>O que eu estou aprendendo</h3>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Lógica de programação</li>
+        <li>Banco de dados básico</li>
+        <li>Estudando a linguagem Java</li>
+        <li>E estou atuando no squad de Dados como estagiario pela 2RPNET</li>
+      </ul>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos">
+      <h2>Projetos</h2>
+
+      <div class="projeto">
+        <h3>Projeto Web – HTML, CSS e JavaScript</h3>
+        <p>Desenvolvi um projeto web como trabalho final da disciplina, utilizando HTML, CSS e JavaScript. O objetivo foi criar uma aplicação funcional com interface organizada e interativa, aplicando conceitos de estruturação de páginas, estilização e lógica de programação no navegador. O projeto permitiu praticar boas práticas de desenvolvimento front-end e a integração entre as três tecnologias para construção de uma página dinâmica.</p>
+        <a href="[LINK DO PROJETO]" target="_blank">Ver projeto</a>
+      </div>
+
+      <div class="projeto">
+        <h3>Projeto de Automação de Cadastro – Estágio</h3>
+        <p>Durante meu estágio, desenvolvi um projeto com o objetivo de resolver um problema operacional da empresa relacionado ao cadastro de usuários em múltiplas plataformas. A solução consistiu em criar um processo que, ao realizar o cadastro em uma única plataforma, automaticamente replica as informações para os demais sistemas utilizados pela empresa, eliminando a necessidade de realizar o cadastro manual em cada sistema.
+
+O projeto contribuiu para reduzir retrabalho, minimizar erros de digitação e aumentar a eficiência do processo de cadastro, além de melhorar a integração e consistência dos dados entre as plataformas.</p>
+        <a href="[LINK DO PROJETO]" target="_blank">Ver projeto</a>
+      </div>
+
+      <div class="projeto">
+        <h3>Automação de Processos e Gestão de Dados – Projeto de Estágio</h3>
+        <p>Participei de um projeto de automação de processos na empresa, sendo responsável pela estruturação e controle dos dados utilizados na automação. Meu papel foi garantir que as informações fossem armazenadas, organizadas e transferidas entre sistemas sem perda ou inconsistência, contribuindo para a segurança, integridade e confiabilidade dos dados da empresa durante o funcionamento da automação.</p>
+        <a href="[LINK DO PROJETO]" target="_blank">Ver projeto</a>
+      </div>
+
+      <p class="obs">
+        Obs: Ainda estou no começo, então meus projetos são simples 🙂
+      </p>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+      <h2>Contato</h2>
+      <p><strong>E-mail:</strong> enzotomasdesouza@gmail.com</p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/enzo-tomas?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">Enzo Tomas</a></p>
+      <p><strong>GitHub:</strong> <a href="[LINK GITHUB]" target="_blank">Enzo Gabriel</a></p>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>© 2026 - Enzo</p>
+  </footer>
+</body>
+</html>
+
+
+
+
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #0f172a;
+  color:  #e2e8f0;
+}
+
+header {
+  background: #020617;
+  color: rgb(255, 255, 255);
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #e2e8f0;
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+section {
+  background: rgb(75, 84, 114);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.projeto {
+  border: 1px solid #334155;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.projeto a {
+  color: #3b82f6;
+  font-weight: bold;
+}
+
+.obs {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #eae3e3;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #666;
+}
+.header-perfil{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+}
+
+.foto-perfil{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid white;
+}
+
+#projetos{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+#projetos h2,
+#projetos .obs{
+  grid-column: 1 / -1;
+}
+
+.projeto{
+  transition: 0.3s;
+}
+
+.projeto:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
